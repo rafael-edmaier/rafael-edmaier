@@ -1,4 +1,6 @@
-## Hi there 👋
+### Hi, I'm Rafael 👋
+
+Right now I'm building my own training app for triathlon and the gym. It pulls activities and raw .FIT files from the Garmin Connect API and turns them into the metrics I actually train by, like training load, recovery, pacing trends and strength progress.
 
 <!--
 **rafael-edmaier/rafael-edmaier** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
