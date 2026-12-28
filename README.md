@@ -1,6 +1,6 @@
 ### Hi, I'm Rafael 👋
 
-Right now I'm building my own training app for triathlon and the gym. It pulls activities and raw .FIT files from the Garmin Connect API and turns them into the metrics I actually train by, like training load, recovery, pacing trends and strength progress.
+Right now I'm building **Askeo**, my own training app for triathlon and the gym. It pulls my activities and recovery data from the Garmin Connect API and turns them into the metrics I actually train by, like training load, fatigue and form. Claude drafts the training plan and suggests changes, and I decide what goes into my calendar.
 
 <!--
 **rafael-edmaier/rafael-edmaier** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
